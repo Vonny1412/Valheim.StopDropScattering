@@ -30,7 +30,11 @@ namespace StopDropScattering.Patches
 
             if (!matcher.IsValid)
             {
-                throw new InvalidOperationException("MineRock5.DamageArea: Drop position calculation not found.");
+                Plugin.Log.LogWarning(
+                    "MineRock5.DamageArea: Drop position calculation not found. " +
+                    "The method may have been modified by another mod. Skipping patch."
+                );
+                return matcher.InstructionEnumeration();
             }
 
             matcher.Advance(4);

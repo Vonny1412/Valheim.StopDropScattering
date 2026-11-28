@@ -12,6 +12,13 @@ Instead of spawning at the mined rock, these items appear directly near the play
 
 **The mod does not change which items drop, their drop rates, or their quantities.** It only adjusts their spawn position.
 
+## Compatibility
+
+Mods that replace the vanilla mining drop logic may be incompatible with StopDropScattering.
+
+**Known incompatibilities:**
+- **Star Level System** — replaces the vanilla mining drop logic, preventing StopDropScattering from adjusting the affected drop positions.
+
 ## Multiplayer
 
 Works in both singleplayer and multiplayer.
